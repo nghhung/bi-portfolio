@@ -1,0 +1,147 @@
+import type { SkillsData } from '../types';
+
+export const skillsData: SkillsData = {
+  categories: {
+    automation: [
+      {
+        id: 'selenium',
+        name: 'Selenium WebDriver',
+        icon: '🤖',
+        proficiency: 95,
+        category: 'automation',
+      },
+      {
+        id: 'cypress',
+        name: 'Cypress',
+        icon: '🌲',
+        proficiency: 90,
+        category: 'automation',
+      },
+      {
+        id: 'playwright',
+        name: 'Playwright',
+        icon: '🎭',
+        proficiency: 85,
+        category: 'automation',
+      },
+      {
+        id: 'api-testing',
+        name: 'API Testing (Postman, REST Assured)',
+        icon: '🔌',
+        proficiency: 92,
+        category: 'automation',
+      },
+      {
+        id: 'performance',
+        name: 'Performance Testing (JMeter, K6)',
+        icon: '⚡',
+        proficiency: 80,
+        category: 'automation',
+      },
+    ],
+    manual: [
+      {
+        id: 'test-planning',
+        name: 'Test Planning & Strategy',
+        icon: '📋',
+        proficiency: 95,
+        category: 'manual',
+      },
+      {
+        id: 'test-case-design',
+        name: 'Test Case Design',
+        icon: '✍️',
+        proficiency: 93,
+        category: 'manual',
+      },
+      {
+        id: 'bug-tracking',
+        name: 'Bug Tracking (Jira, Azure DevOps)',
+        icon: '🐛',
+        proficiency: 90,
+        category: 'manual',
+      },
+      {
+        id: 'exploratory',
+        name: 'Exploratory Testing',
+        icon: '🔍',
+        proficiency: 88,
+        category: 'manual',
+      },
+      {
+        id: 'regression',
+        name: 'Regression Testing',
+        icon: '🔄',
+        proficiency: 92,
+        category: 'manual',
+      },
+    ],
+    management: [
+      {
+        id: 'team-leadership',
+        name: 'Team Leadership',
+        icon: '👥',
+        proficiency: 90,
+        category: 'management',
+      },
+      {
+        id: 'agile-scrum',
+        name: 'Agile/Scrum',
+        icon: '🏃',
+        proficiency: 92,
+        category: 'management',
+      },
+      {
+        id: 'process-improvement',
+        name: 'Process Improvement',
+        icon: '📈',
+        proficiency: 88,
+        category: 'management',
+      },
+      {
+        id: 'stakeholder',
+        name: 'Stakeholder Communication',
+        icon: '💬',
+        proficiency: 85,
+        category: 'management',
+      },
+      {
+        id: 'risk-management',
+        name: 'Risk Management',
+        icon: '⚠️',
+        proficiency: 87,
+        category: 'management',
+      },
+    ],
+    training: [
+      {
+        id: 'mentoring',
+        name: 'Mentoring & Coaching',
+        icon: '🎓',
+        proficiency: 90,
+        category: 'training',
+      },
+      {
+        id: 'onboarding',
+        name: 'Team Onboarding',
+        icon: '🚀',
+        proficiency: 88,
+        category: 'training',
+      },
+      {
+        id: 'workshops',
+        name: 'Technical Workshops',
+        icon: '🛠️',
+        proficiency: 85,
+        category: 'training',
+      },
+      {
+        id: 'documentation',
+        name: 'Documentation & Knowledge Sharing',
+        icon: '📚',
+        proficiency: 92,
+        category: 'training',
+      },
+    ],
+  },
+};

@@ -1,0 +1,124 @@
+{
+  "common": {
+    "navigation": {
+      "home": "Trang chủ",
+      "about": "Giới thiệu",
+      "skills": "Kỹ năng",
+      "experience": "Kinh nghiệm",
+      "projects": "Dự án",
+      "blog": "Blog",
+      "contact": "Liên hệ"
+    },
+    "buttons": {
+      "contactMe": "Liên hệ",
+      "viewResume": "Xem CV",
+      "learnMore": "Tìm hiểu thêm",
+      "viewAll": "Xem tất cả",
+      "submit": "Gửi",
+      "backToTop": "Về đầu trang",
+      "readMore": "Đọc thêm",
+      "viewCaseStudy": "Xem Case Study"
+    },
+    "theme": {
+      "light": "Sáng",
+      "dark": "Tối"
+    },
+    "language": {
+      "en": "English",
+      "vi": "Tiếng Việt"
+    }
+  },
+  "hero": {
+    "greeting": "Xin chào, tôi là",
+    "title": "QA Manager",
+    "tagline": "Xây dựng Chất lượng trong Từng Dòng Code"
+  },
+  "about": {
+    "title": "Giới thiệu",
+    "subtitle": "Tóm tắt Chuyên môn",
+    "stats": {
+      "yearsExperience": "Năm Kinh nghiệm",
+      "projectsCompleted": "Dự án Hoàn thành",
+      "teamSizeManaged": "Thành viên Quản lý",
+      "certifications": "Chứng chỉ"
+    }
+  },
+  "skills": {
+    "title": "Kỹ năng",
+    "subtitle": "Chuyên môn Kỹ thuật & Nghề nghiệp",
+    "categories": {
+      "automation": "Kiểm thử Tự động",
+      "manual": "Kiểm thử Thủ công",
+      "management": "Quản lý Nhóm",
+      "training": "Đào tạo & Hướng dẫn"
+    },
+    "proficiency": "Mức độ thành thạo"
+  },
+  "experience": {
+    "title": "Kinh nghiệm",
+    "subtitle": "Hành trình Nghề nghiệp",
+    "present": "Hiện tại",
+    "responsibilities": "Trách nhiệm",
+    "achievements": "Thành tựu Nổi bật"
+  },
+  "projects": {
+    "title": "Dự án & Thành tựu",
+    "subtitle": "Công việc Tiêu biểu",
+    "technologies": "Công nghệ",
+    "outcomes": "Kết quả",
+    "caseStudy": "Case Study"
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Chia sẻ & Bài viết",
+    "readMore": "Đọc thêm",
+    "minRead": "phút đọc",
+    "viewAll": "Xem tất cả Bài viết",
+    "categories": {
+      "all": "Tất cả",
+      "automationTesting": "Kiểm thử Tự động",
+      "manualTesting": "Kiểm thử Thủ công",
+      "qaBestPractices": "Thực hành QA Tốt nhất",
+      "teamManagement": "Quản lý Nhóm",
+      "careerTips": "Mẹo Nghề nghiệp"
+    },
+    "noArticles": "Không tìm thấy bài viết",
+    "backToBlog": "Quay lại Blog"
+  },
+  "contact": {
+    "title": "Liên hệ",
+    "subtitle": "Kết nối với Tôi",
+    "form": {
+      "name": "Họ tên",
+      "namePlaceholder": "Tên của bạn",
+      "email": "Email",
+      "emailPlaceholder": "email.cua.ban@example.com",
+      "subject": "Chủ đề",
+      "subjectPlaceholder": "Bạn muốn trao đổi về điều gì?",
+      "message": "Tin nhắn",
+      "messagePlaceholder": "Nội dung tin nhắn...",
+      "submit": "Gửi tin nhắn",
+      "success": "Cảm ơn bạn! Tin nhắn đã được gửi thành công."
+    },
+    "validation": {
+      "nameRequired": "Vui lòng nhập họ tên",
+      "emailRequired": "Vui lòng nhập email",
+      "emailInvalid": "Vui lòng nhập email hợp lệ",
+      "subjectRequired": "Vui lòng nhập chủ đề",
+      "messageRequired": "Vui lòng nhập tin nhắn"
+    },
+    "connect": "Kết nối với Tôi",
+    "emailDirectly": "Hoặc gửi email trực tiếp tại"
+  },
+  "footer": {
+    "copyright": "Bản quyền được bảo lưu.",
+    "quickLinks": "Liên kết Nhanh",
+    "connect": "Kết nối",
+    "madeWith": "Được tạo với"
+  },
+  "notFound": {
+    "title": "Không tìm thấy Trang",
+    "message": "Trang bạn đang tìm kiếm không tồn tại.",
+    "backHome": "Về Trang chủ"
+  }
+}

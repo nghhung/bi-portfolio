@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Enable class-based dark mode for Tailwind v4 */
+@variant dark (&:where(.dark, .dark *));
+
+/* Custom base styles */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Ensure dark mode works */
+.dark {
+  color-scheme: dark;
+}
+

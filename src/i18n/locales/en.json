@@ -1,0 +1,124 @@
+{
+  "common": {
+    "navigation": {
+      "home": "Home",
+      "about": "About",
+      "skills": "Skills",
+      "experience": "Experience",
+      "projects": "Projects",
+      "blog": "Blog",
+      "contact": "Contact"
+    },
+    "buttons": {
+      "contactMe": "Contact Me",
+      "viewResume": "View Resume",
+      "learnMore": "Learn More",
+      "viewAll": "View All",
+      "submit": "Submit",
+      "backToTop": "Back to Top",
+      "readMore": "Read More",
+      "viewCaseStudy": "View Case Study"
+    },
+    "theme": {
+      "light": "Light",
+      "dark": "Dark"
+    },
+    "language": {
+      "en": "English",
+      "vi": "Tiếng Việt"
+    }
+  },
+  "hero": {
+    "greeting": "Hello, I'm",
+    "title": "QA Manager",
+    "tagline": "Building Quality into Every Line of Code"
+  },
+  "about": {
+    "title": "About Me",
+    "subtitle": "Professional Summary",
+    "stats": {
+      "yearsExperience": "Years Experience",
+      "projectsCompleted": "Projects Completed",
+      "teamSizeManaged": "Team Members Managed",
+      "certifications": "Certifications"
+    }
+  },
+  "skills": {
+    "title": "Skills",
+    "subtitle": "Technical & Professional Expertise",
+    "categories": {
+      "automation": "Automation Testing",
+      "manual": "Manual Testing",
+      "management": "Team Management",
+      "training": "Training & Mentoring"
+    },
+    "proficiency": "Proficiency"
+  },
+  "experience": {
+    "title": "Experience",
+    "subtitle": "Professional Journey",
+    "present": "Present",
+    "responsibilities": "Responsibilities",
+    "achievements": "Key Achievements"
+  },
+  "projects": {
+    "title": "Projects & Achievements",
+    "subtitle": "Notable Work",
+    "technologies": "Technologies",
+    "outcomes": "Outcomes",
+    "caseStudy": "Case Study"
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Insights & Articles",
+    "readMore": "Read More",
+    "minRead": "min read",
+    "viewAll": "View All Articles",
+    "categories": {
+      "all": "All",
+      "automationTesting": "Automation Testing",
+      "manualTesting": "Manual Testing",
+      "qaBestPractices": "QA Best Practices",
+      "teamManagement": "Team Management",
+      "careerTips": "Career Tips"
+    },
+    "noArticles": "No articles found",
+    "backToBlog": "Back to Blog"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Get in Touch",
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "your.email@example.com",
+      "subject": "Subject",
+      "subjectPlaceholder": "What is this about?",
+      "message": "Message",
+      "messagePlaceholder": "Your message...",
+      "submit": "Send Message",
+      "success": "Thank you! Your message has been sent successfully."
+    },
+    "validation": {
+      "nameRequired": "Name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email",
+      "subjectRequired": "Subject is required",
+      "messageRequired": "Message is required"
+    },
+    "connect": "Connect With Me",
+    "emailDirectly": "Or email me directly at"
+  },
+  "footer": {
+    "copyright": "All rights reserved.",
+    "quickLinks": "Quick Links",
+    "connect": "Connect",
+    "madeWith": "Made with"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "message": "The page you're looking for doesn't exist.",
+    "backHome": "Back to Home"
+  }
+}
